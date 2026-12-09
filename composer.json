@@ -1,0 +1,25 @@
+{
+    "name": "hryvinskyi/magento2-email-pack",
+    "version": "1.0.0",
+    "description": "Email tools for Magento 2: a log of every email the store sends, with its content, attachments and resend, a guard that keeps the mail of a test or staging store away from real people, and a test email with checks of the mail settings.",
+    "type": "metapackage",
+    "require": {
+        "magento/framework": "*",
+        "hryvinskyi/magento2-email-transport": "1.0.*",
+        "hryvinskyi/magento2-module-email-logger": "2.0.*",
+        "hryvinskyi/magento2-email-guard": "1.0.*",
+        "hryvinskyi/magento2-email-diagnostics": "1.0.*"
+    },
+    "suggest": {
+        "hryvinskyi/magento2-email-logger-gdpr": "Adds the logged emails to the data-subject requests of hryvinskyi/magento2-gdpr: exports and erases the emails sent to a person's address"
+    },
+    "authors": [
+        {
+            "name": "Volodymyr Hryvinskyi",
+            "email": "volodymyr@hryvinskyi.com"
+        }
+    ],
+    "license": [
+        "MIT"
+    ]
+}
